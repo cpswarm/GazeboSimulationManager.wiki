@@ -1,4 +1,4 @@
-## Setup of StageSimulationManager
+## Setup of GazeboSimulationManager
 
 Install ROS system and set up the Ros environment variable `ROS_MASTER_URI=http://localhost:11311` by default in order to set up your local machine as a ROS master.
 ``` bash
