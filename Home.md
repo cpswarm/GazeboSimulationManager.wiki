@@ -6,6 +6,8 @@ The developers that want to contribute to the project have to set up their envir
 
 The software can be debugged, as indicated in this [page](debug).
 
-Finally, its dependencies can be updated using the procedure indicated in [this page](update)
+Its dependencies can be updated using the procedure indicated in [this page](update).
+
+Finally, this [page](features) explains the features provided by the SM.
 
 
